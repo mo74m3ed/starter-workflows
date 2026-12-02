@@ -1,6 +1,6 @@
 {
     "name": "Rails - Build and Run Linters",
-    "description": "Build Rails application and run linters",
+    "description": "Install dependencies and run linters on Rails application",
     "iconName": "ruby",
     "categories": ["Continuous integration", "Ruby", "Rails"]
 }
